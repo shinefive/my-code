@@ -1,0 +1,18 @@
+# Claude Code 内部配置
+.claude/
+
+# macOS 垃圾
+.DS_Store
+__MACOSX/
+*.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 临时 / 日志
+*.log
+*.tmp
